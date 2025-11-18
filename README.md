@@ -1,0 +1,2 @@
+# SafeOS
+Ai Security Assistant
